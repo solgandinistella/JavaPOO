@@ -6,6 +6,11 @@ import java.util.Random;
 
 import org.ch25.util.Imprimible;
 
+/**
+ * La clase CuentaDeUsuario hace ...
+ * @author Sol
+ * @version 1.1
+ */
 public abstract class CuentaDeUsuario implements Imprimible{
 	//Los números de cuenta del banco iniciarán después de 1000
 	private static int consecutivo=1000; 
@@ -19,6 +24,13 @@ public abstract class CuentaDeUsuario implements Imprimible{
 		this.nomCli = nomCli;
 	}
 
+	/**
+	 * Descripción del método
+	 * @param saldo {double} saldo del cliente...
+	 * @param numeroCliente {string} número de cuenta
+	 * @param fechaApertura {date} fecha en la que se abre la cuenta
+	 * @param nomCli {string} el nombre del cliente
+	 */
 	public CuentaDeUsuario(double saldo, String numeroCliente, Date fechaApertura,
 						   String nomCli) {
 	    this.saldo = saldo;
@@ -32,6 +44,10 @@ public abstract class CuentaDeUsuario implements Imprimible{
 		this.fechaApertura = fechaApertura;
 	}//constructor
 
+	/**
+	 * Détodo getAbs que devuelve un valor abosuluto
+	 * @return {int} valor absoluto de ...
+	 */
 	private static int getAbs() {
 		return Math.abs(new Random().nextInt());
 	}
